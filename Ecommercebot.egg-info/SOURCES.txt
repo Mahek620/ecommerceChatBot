@@ -1,0 +1,14 @@
+README.md
+setup.py
+Ecommercebot.egg-info/PKG-INFO
+Ecommercebot.egg-info/SOURCES.txt
+Ecommercebot.egg-info/dependency_links.txt
+Ecommercebot.egg-info/requires.txt
+Ecommercebot.egg-info/top_level.txt
+chatbot/__init__.py
+chatbot/exception.py
+chatbot/logger.py
+ecommbot/__init__.py
+ecommbot/data_converter.py
+ecommbot/ingest.py
+ecommbot/retrival_generation.py
